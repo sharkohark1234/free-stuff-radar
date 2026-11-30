@@ -4,18 +4,33 @@ A curated, **verified** list of free resources for developers and students — f
 
 Every source here was opened and checked live before being added. Dead or stale lists are removed. Updated regularly.
 
-**Last full verification: 2026-11-26**
+**Last full verification: 2026-11-30**
 
 ---
+
+## Latest verified finds — 30 Nov 2026
+
+Time-sensitive, all checked live on 30 Nov 2026. Older entries move out as they expire.
+
+- **[Microsoft Fabric Data Days 2026](https://community.fabric.microsoft.com/c/campaign-form/page?campaignID=Y2FtcGFpZ24tMTc5MzEzNjkwNTY2NQ)** — Free Microsoft certification exam vouchers: 100% free for DP-600 / DP-700 / DP-800 (exam by **31 Dec 2026**), 50% off PL-300 / DP-900 / DP-300 / DP-420 (exam by **31 Jan 2027**). Needs a free Fabric Community account, 2 Data Days sessions watched, 85%+ on the practice assessment (for the 100% vouchers); request the voucher by **10 Dec 2026**, one per person.
+- **[GFG × NPCI 21 Days POTD Challenge](https://www.geeksforgeeks.org/problem-of-the-day)** — Free swags (laptop cooling pad, phone stand, GfG T-shirt + bag, limited quantities). Solve 1 GeeksforGeeks Problem of the Day daily for 21 consecutive days, **28 Nov 2026 – 15 Jan 2027**, and post each day's solution on LinkedIn/X.
+- **[Kiroween 2026](https://kiroween.devpost.com/)** — $100,000+ in prizes (1st $30,000) for a new app built with AWS Kiro; free entry, India eligible. Submit by **4 Dec 2026**. Registered participants can also request 4,000 free Kiro credits — request by **1 Dec 2026**, redeem by 4 Dec.
+- **[Codegeist 2026](https://codegeist2026.devpost.com/)** — $120,000+ in prizes for a Forge app for Jira / Confluence / Rovo / Teamwork Graph; free entry, India eligible. Submit by **22 Dec 2026**. First 300 eligible submissions also get an Atlassian Developer Swag Pack.
+- **[Halo post-training competition](https://whitecircle.com/halo/competition)** — $200,000 cash + $1.5M in compute/API credits (OpenAI, Mistral, Modal, Baseten, Nebius, OpenRouter, AWS, Lovable) free for every accepted participant. Runs 1–10 Dec 2026, teams of 1–4, worldwide. Apply by **30 Nov 2026** — acceptance is selective (show models you've trained or optimized), advanced ML competition, not easy-entry.
+- **[Nebius AI Builder Program](https://dev.nebius.com/builders)** — $125 in free credits ($25 Nebius AI Cloud GPU + $25 Token Factory inference + $25 Tavily web-search + $50 Toloka evaluation), no credit card needed; credits expire 90 days after issuance. Signup needs a GitHub profile URL.
+
+## Latest verified finds — 28 Nov 2026
+
+- **[AMD AI Developer Program](https://developer.amd.com/cloud-credit/)** — Free to join (application/approval): pick one — $100 AMD Instinct Developer Cloud GPU credit (~50 hours, expires 30 days after activation) or $50 Fireworks AI credit (redeem within 90 days). Token Lab also gives 5 complimentary points (30-day validity, no credit request needed).
 
 ## Latest verified finds — 26 Nov 2026
 
 Time-sensitive, all checked live on 26 Nov 2026. Older entries move out as they expire.
 
 - **[Google PromptWars Virtual 2026](https://promptwars.in)** — Free virtual prompt-engineering competition for India (18+). Earn Prompt Credits by completing tasks and redeem them for free swags. Register free on the site.
-- **[Z.ai AutoClaw — 50M free tokens](https://autoclaw.z.ai)** — 50 million free tokens for AutoClaw users. Claim inside the AutoClaw client by **29 Nov 2026 (UTC+8)** — in-client only, no web signup.
+- **[Z.ai AutoClaw — 50M free tokens](https://autoclaw.z.ai)** — 50 million free tokens for AutoClaw users. Claim inside the AutoClaw client by **29 Nov 2026 (UTC+8)** — in-client only, no web signup. **Ended 29 Nov 2026.**
 - **[Cloud9 × JetBrains "Sky's the Limit" hackathon](https://cloud9.devpost.com)** — $25,000 prize pool; every participant gets 2 months of JetBrains free. Build with JetBrains tools, submit on Devpost by **12 Jan 2027**.
-- **[AI for Church hackathon](https://devpost.com)** — $2,500 prize pool + 100 Lovable credits for participants. Niche theme (church/community tools). Submissions due **27 Nov 2026** — act fast.
+- **[AI for Church hackathon](https://devpost.com)** — $2,500 prize pool + 100 Lovable credits for participants. Niche theme (church/community tools). Submissions due **27 Nov 2026** — act fast. **Ended 27 Nov 2026.**
 
 ## Latest verified finds — 24 Nov 2026
 
@@ -53,6 +68,8 @@ Time-sensitive, all checked live on 24 Nov 2026. Older entries move out as they 
 - **[Modal](https://modal.com)** — Serverless GPU/CPU platform for AI workloads with a free starter compute credit (~$30/month reported), billed by the second after that.
 - **[Lightning AI](https://lightning.ai)** — Cloud AI development platform (Lightning Studios) with free credits to start training and deploying models.
 - **[Hugging Face Spaces](https://huggingface.co/spaces)** — Host and run ML demos/apps; ZeroGPU gives free GPU time to Spaces.
+- **[Perq — Compute Crunch Pack](https://perq.sh/packs/compute-crunch-pack)** — 21 verified GPU/compute offers (free tiers, signup credits, startup programs), re-verified 29 Nov 2026.
+- **[TheGrantIndex — Free GPU credits for startups](https://thegrantindex.com/guides/free-gpu-credits-for-startups/)** — GPU credit programs checked against official pages (Runpod, NVIDIA Inception, Lambda, EuroHPC), updated 27 Nov 2026.
 
 ## Free APIs & AI credits
 
@@ -76,6 +93,7 @@ Time-sensitive, all checked live on 24 Nov 2026. Older entries move out as they 
 - **[CTFtime](https://ctftime.org)** — Calendar and rankings hub for Capture-The-Flag security competitions worldwide.
 - **[DoraHacks](https://dorahacks.io)** — Global hackathon platform, strong in AI and Web3, with cash prizes, grants and bounties.
 - **[HackerEarth Challenges](https://www.hackerearth.com/challenges/hackathon)** — Hackathons and hiring challenges run by companies.
+- **[AgentHustles — AI hackathons with cash prizes](https://www.agenthustles.com/answers/ai-hackathons-with-cash-prizes/)** — Open AI hackathons with prize amounts, deadlines and country exclusions, each checked against its Devpost/official page (28 Nov 2026).
 
 ## Paid open-source programs
 
