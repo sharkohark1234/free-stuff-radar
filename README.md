@@ -4,9 +4,18 @@ A curated, **verified** list of free resources for developers and students — f
 
 Every source here was opened and checked live before being added. Dead or stale lists are removed. Updated regularly.
 
-**Last full verification: 2026-11-30**
+**Last full verification: 2026-12-02**
 
 ---
+
+## Latest verified finds — 2 Dec 2026
+
+Time-sensitive, all checked live on 2 Dec 2026. Older entries move out as they expire.
+
+- **[Appwrite Init 2026](https://appwrite.io/init)** — Free swag giveaways, 30 Nov – 4 Dec 2026: create a free Appwrite account, claim your personalised Init pass and share it for a chance to win exclusive Init swag (hoodie, tee, cap, beanie, mug). Daily swag days 1–4, full collection as the day-5 grand prize. Free, worldwide.
+- **[Starlight Arena (Parsewave)](https://compete.parsewave.ai)** — $50,000 prize pool for AI red-teaming with no coding: get AI agents to break their own rules via chat messages, emails, tickets or files. Free entry, individuals only, 16+. Runs 24 Nov – 14 Dec 2026.
+- **[Cognizant Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com)** — $10,000 cash ($5,000 / $3,000 / $2,000) + $3,000 Mozilla Otari credits for building an open agentic website. Free entry, India eligible. Submit by 11 Jan 2027, 8:00 AM PT (9:30 PM IST).
+- **[AceCloud](https://acecloud.ai)** — ₹20,000 (~$200) free GPU credits for new users, no credit card required, usable on H100/H200/A100/L40S GPUs and other products. Catch: KYC verification needed; use credits fast (GPU pages say valid 7 days from sign-up, FAQ says 30-day window).
 
 ## Latest verified finds — 30 Nov 2026
 
@@ -14,9 +23,9 @@ Time-sensitive, all checked live on 30 Nov 2026. Older entries move out as they 
 
 - **[Microsoft Fabric Data Days 2026](https://community.fabric.microsoft.com/c/campaign-form/page?campaignID=Y2FtcGFpZ24tMTc5MzEzNjkwNTY2NQ)** — Free Microsoft certification exam vouchers: 100% free for DP-600 / DP-700 / DP-800 (exam by **31 Dec 2026**), 50% off PL-300 / DP-900 / DP-300 / DP-420 (exam by **31 Jan 2027**). Needs a free Fabric Community account, 2 Data Days sessions watched, 85%+ on the practice assessment (for the 100% vouchers); request the voucher by **10 Dec 2026**, one per person.
 - **[GFG × NPCI 21 Days POTD Challenge](https://www.geeksforgeeks.org/problem-of-the-day)** — Free swags (laptop cooling pad, phone stand, GfG T-shirt + bag, limited quantities). Solve 1 GeeksforGeeks Problem of the Day daily for 21 consecutive days, **28 Nov 2026 – 15 Jan 2027**, and post each day's solution on LinkedIn/X.
-- **[Kiroween 2026](https://kiroween.devpost.com/)** — $100,000+ in prizes (1st $30,000) for a new app built with AWS Kiro; free entry, India eligible. Submit by **4 Dec 2026**. Registered participants can also request 4,000 free Kiro credits — request by **1 Dec 2026**, redeem by 4 Dec.
+- **[Kiroween 2026](https://kiroween.devpost.com/)** — $100,000+ in prizes (1st $30,000) for a new app built with AWS Kiro; free entry, India eligible. Submit by **4 Dec 2026**. ~~4,000 free Kiro credits for registered participants — request by 1 Dec 2026~~ — credit-request window closed 1 Dec; submissions still open till 4 Dec.
 - **[Codegeist 2026](https://codegeist2026.devpost.com/)** — $120,000+ in prizes for a Forge app for Jira / Confluence / Rovo / Teamwork Graph; free entry, India eligible. Submit by **22 Dec 2026**. First 300 eligible submissions also get an Atlassian Developer Swag Pack.
-- **[Halo post-training competition](https://whitecircle.com/halo/competition)** — $200,000 cash + $1.5M in compute/API credits (OpenAI, Mistral, Modal, Baseten, Nebius, OpenRouter, AWS, Lovable) free for every accepted participant. Runs 1–10 Dec 2026, teams of 1–4, worldwide. Apply by **30 Nov 2026** — acceptance is selective (show models you've trained or optimized), advanced ML competition, not easy-entry.
+- **[Halo post-training competition](https://whitecircle.com/halo/competition)** — $200,000 cash + $1.5M in compute/API credits (OpenAI, Mistral, Modal, Baseten, Nebius, OpenRouter, AWS, Lovable) free for every accepted participant. Runs 1–10 Dec 2026, teams of 1–4, worldwide. **Applications closed 30 Nov 2026** — competition now running for accepted teams; acceptance is selective (show models you've trained or optimized), advanced ML competition, not easy-entry.
 - **[Nebius AI Builder Program](https://dev.nebius.com/builders)** — $125 in free credits ($25 Nebius AI Cloud GPU + $25 Token Factory inference + $25 Tavily web-search + $50 Toloka evaluation), no credit card needed; credits expire 90 days after issuance. Signup needs a GitHub profile URL.
 
 ## Latest verified finds — 28 Nov 2026
