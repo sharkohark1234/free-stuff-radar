@@ -79,6 +79,7 @@ Time-sensitive, all checked live on 24 Nov 2026. Older entries move out as they 
 - **[SP Cloud Academy — 2026 Free Cloud Credits List](https://spca.education/2026-free-cloud-credits-list-aws-azure-gcp-more/)** — Provider-by-provider rundown: AWS, Azure, GCP ($300 trial), Oracle Always Free, IBM, plus startup programs (AWS Activate, Microsoft Founders Hub, Google for Startups).
 - **[GrabAIcredits](https://grabaicredits.com)** — Aggregator of AI-credit deals and free routes to AI tools (student packs, free API tiers, startup programs), each deal dated and verified.
 - **[CloudCredits.io](https://cloudcredits.io)** — Open-source vault of 200+ startup tools, software deals and credits (AWS, Google Cloud, Azure and more), community-verified, no ads or affiliate links.
+- **[Creditable — startup credits by investor](https://creditable.vc/startup-credits-by-investor)** — Look up a fund or accelerator to find programs whose providers mention it. Free to search without signing up. A name match alone cannot establish eligibility.
 
 ## Free GPU / CPU compute
 
